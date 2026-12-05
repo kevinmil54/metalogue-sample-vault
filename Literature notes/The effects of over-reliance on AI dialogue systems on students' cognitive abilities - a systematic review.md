@@ -16,7 +16,7 @@ date-read:
 
 # The effects of over-reliance on AI dialogue systems on students' cognitive abilities: a systematic review
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=The%20effects%20of%20over-reliance%20on%20AI%20dialogue%20systems%20on%20students%27%20cognitive%20abilities%20-%20a%20systematic%20review) · [Open in Zotero](zotero://select/items/@zhai2024) · **Cite:** [@zhai2024] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=The%20effects%20of%20over-reliance%20on%20AI%20dialogue%20systems%20on%20students%27%20cognitive%20abilities%20-%20a%20systematic%20review) · [Open in Zotero](zotero://select/items/@zhai2024) · **Cite:** [@zhai2024] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

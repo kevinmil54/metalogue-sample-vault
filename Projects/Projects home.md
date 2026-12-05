@@ -3,7 +3,7 @@ tags: [home]
 title: Projects home
 ---
 
-[➕ New project](obsidian://second-reader?new-project=1)
+[➕ New project](obsidian://metalogue?new-project=1)
 
 ## Projects
 

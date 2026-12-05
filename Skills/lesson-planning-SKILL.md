@@ -41,7 +41,7 @@ Some seminars have discussion conventions that should be followed consistently a
 
 ## Vault workflow
 
-This is how the phases are run inside an Obsidian vault set up for Second Reader. Use it as the default and adapt it to your course.
+This is how the phases are run inside an Obsidian vault set up for Metalogue. Use it as the default and adapt it to your course.
 
 ### Where things live
 

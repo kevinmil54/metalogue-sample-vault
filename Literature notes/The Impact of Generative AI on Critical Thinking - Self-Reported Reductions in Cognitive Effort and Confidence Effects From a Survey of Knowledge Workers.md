@@ -16,7 +16,7 @@ date-read:
 
 # The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=The%20Impact%20of%20Generative%20AI%20on%20Critical%20Thinking%20-%20Self-Reported%20Reductions%20in%20Cognitive%20Effort%20and%20Confidence%20Effects%20From%20a%20Survey%20of%20Knowledge%20Workers) · [Open in Zotero](zotero://select/items/@lee2025) · **Cite:** [@lee2025] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=The%20Impact%20of%20Generative%20AI%20on%20Critical%20Thinking%20-%20Self-Reported%20Reductions%20in%20Cognitive%20Effort%20and%20Confidence%20Effects%20From%20a%20Survey%20of%20Knowledge%20Workers) · [Open in Zotero](zotero://select/items/@lee2025) · **Cite:** [@lee2025] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

@@ -14,8 +14,8 @@ These are the Claude skills I use to plan and run classes and to work on project
 | [[japanese-lesson-plan-SKILL]] | Turns a lesson plan into lesson-study format: anticipated student responses, teacher moves beside them, and a board plan. The blank board-plan sheets are in `bansho-templates/`. |
 | [[term-feedback-workflow-skill]] | A report on a whole term's teaching from transcripts of classes early and late in the term. |
 | [[course-setup-coursenotes-SKILL]] | Sets up a course's readings from the syllabus: checks citations, makes literature notes and class notes, and builds update packages for students. Most of the work is done by the Python tool in `Tools/coursenotes`. |
-| [[student-materials-second-reader-SKILL]] | Prepares what students need: the readings file for Zotero, the student copy of the syllabus, the templates, and an announcement. |
-| [[new-project-SKILL]] | Starts a project: a folder in `Projects`, a project note and a project letter. Second Reader's **New project** command does the same thing without Claude. |
+| [[student-materials-metalogue-SKILL]] | Prepares what students need: the readings file for Zotero, the student copy of the syllabus, the templates, and an announcement. |
+| [[new-project-SKILL]] | Starts a project: a folder in `Projects`, a project note and a project letter. Metalogue's **New project** command does the same thing without Claude. |
 | [[place-notes-in-project-outline-SKILL]] | Puts links to permanent notes under the points of a project note's outline. |
 | `literature-note.skill` | Fills in a literature note from an article, with page numbers for quotes. It was written for an earlier version of the literature-note template. |
 

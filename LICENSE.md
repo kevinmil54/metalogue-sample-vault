@@ -8,11 +8,11 @@ The syllabus, course home, meeting notes, templates, other notes and the CSS sni
 
 ## Readings
 
-The PDFs in `Second Reader Sample Readings (Zotero)/files/` belong to their authors and publishers and are included under their own open licenses (all CC BY), listed with attribution in `SOURCES.md`.
+The PDFs in `Metalogue Sample Readings (Zotero)/files/` belong to their authors and publishers and are included under their own open licenses (all CC BY), listed with attribution in `SOURCES.md`.
 
-## Second Reader plugin
+## Metalogue plugin
 
-`.obsidian/plugins/second-reader-promote/` contains the Second Reader plugin (version 2.9.0, as released in Obsidian's community plugin directory), licensed under the GNU General Public License v3.0. Its source code is at https://github.com/kevinmil54/second-reader-obsidian-promote
+`.obsidian/plugins/metalogue/` contains the Metalogue plugin (version 2.9.0, as released in Obsidian's community plugin directory), licensed under the GNU General Public License v3.0. Its source code is at https://github.com/kevinmil54/obsidian-metalogue
 
 ## AnuPpuccin theme
 

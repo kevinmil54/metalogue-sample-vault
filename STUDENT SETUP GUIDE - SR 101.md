@@ -1,8 +1,8 @@
-*This guide covers two cases. If you downloaded the SR 101 starter vault from GitHub, the vault and the course's Zotero collection come together in one download. Its folders, templates, plugins and import format are already set up, so in Part 4 you can skip "Vault folders" and steps a–e. If you are setting up your own vault from scratch, follow every step. The import command in the starter vault is "Second Reader: APA Zotero import".*
+*This guide covers two cases. If you downloaded the SR 101 starter vault from GitHub, the vault and the course's Zotero collection come together in one download. Its folders, templates, plugins and import format are already set up, so in Part 4 you can skip "Vault folders" and steps a–e. If you are setting up your own vault from scratch, follow every step. The import command in the starter vault is "Metalogue: APA Zotero import".*
 
-# Setting Up Your Second Reader Note System
+# Setting Up Your Metalogue Note System
 
-This gets your computer ready to take literature notes the Second Reader way:
+This gets your computer ready to take literature notes the Metalogue way:
 import a paper from Zotero into a structured note, then read it in Zotero
 with your note open right beside it — typing your own notes and highlighting
 as you go. One click syncs your highlights into the note as quotes with page
@@ -12,7 +12,7 @@ your best ideas into standalone permanent notes. It's a one-time setup
 note.
 
 **Already set up from an earlier version?** Don't redo this setup — follow
-**[UPDATING.md](https://github.com/kevinmil54/second-reader-obsidian-promote/blob/main/UPDATING.md)** instead.
+**[UPDATING.md](https://github.com/kevinmil54/obsidian-metalogue/blob/main/UPDATING.md)** instead.
 
 Works on **Mac or Windows**. Steps are marked where they differ.
 
@@ -21,7 +21,7 @@ Works on **Mac or Windows**. Steps are marked where they differ.
 ## How the pieces fit together
 
 Every paper you read becomes a **Literature note** — your own notes on that
-source, plus whatever Second Reader adds. From there, ideas worth keeping on
+source, plus whatever Metalogue adds. From there, ideas worth keeping on
 their own move through three more note types, each with its own top-level
 folder in your vault:
 
@@ -49,7 +49,7 @@ and you can change them. A synthesis note names one topic in its own
 `topic:` property, and a list of the permanent notes on that topic that
 the synthesis note does not link to yet fills itself. A note leaves the list
 when you link it in your own writing. To link one without typing, put the cursor in a claim and run
-"Second Reader: Cite a permanent note here" from the Command Palette.
+"Metalogue: Cite a permanent note here" from the Command Palette.
 
 A Permanent note's **Connections** section is where you link it to the
 Synthesis and Project notes that draw on it. You add those links by hand as
@@ -157,7 +157,7 @@ key the literature notes expect.
 
 1. Find the collection.
    - **Starter vault from GitHub:** it's already in the vault, in the
-     `Second Reader Sample Readings (Zotero)` folder (`Second Reader Sample
+     `Metalogue Sample Readings (Zotero)` folder (`Metalogue Sample
      Readings (Zotero).rdf` and `files`). There's nothing else to download.
    - **A course that posts its readings on Canvas:** download the readings
      file (a `.zip`) and unzip it (**Mac:** double-click it; **Windows:**
@@ -183,7 +183,7 @@ Import it the same way.
 
 ---
 
-## 4. Set up Obsidian for the Second Reader note system
+## 4. Set up Obsidian for the Metalogue note system
 
 ### Vault folders
 
@@ -220,30 +220,30 @@ Settings (gear icon) → **Community plugins** → **Turn on community
 plugins** (you'll see a one-time warning about third-party code — this is
 expected).
 
-### b. Install "Second Reader"
+### b. Install "Metalogue"
 One plugin does everything: imports papers from Zotero, syncs your
 highlights, and promotes permanent-note candidates. You **don't** need the
-separate "Zotero Integration" community plugin; Second Reader includes it.
+separate "Zotero Integration" community plugin; Metalogue includes it.
 
-In the SR 101 starter vault, Second Reader is already installed and
+In the SR 101 starter vault, Metalogue is already installed and
 enabled. In any other vault:
 
-1. Settings → Community plugins → **Browse** → search **"Second Reader"**
+1. Settings → Community plugins → **Browse** → search **"Metalogue"**
    → **Install** → **Enable**.
 2. **If you have the "Zotero Integration" plugin from another class, turn
    it off** (Settings → Community plugins). Otherwise you'll see two sets
-   of look-alike commands. Second Reader reminds you with a message until
+   of look-alike commands. Metalogue reminds you with a message until
    you do.
-3. If you installed Second Reader earlier through BRAT, open BRAT's
-   settings and remove `kevinmil54/second-reader-obsidian-promote` from
-   its list of beta plugins, leaving Second Reader installed. Obsidian then
+3. If you installed Metalogue earlier through BRAT, open BRAT's
+   settings and remove `kevinmil54/obsidian-metalogue` from
+   its list of beta plugins, leaving Metalogue installed. Obsidian then
    updates it from the community directory, and your settings carry over.
 
 ### c. Get the two templates into your vault
 Your instructor will give you two files — **`Literature Note Template -
 Zotero Import.md`** and **`Permanent Note Template.md`** — or you can get
 them from
-**[the class repo's Templates folder](https://github.com/kevinmil54/second-reader-obsidian-promote/tree/main/Templates)**
+**[the class repo's Templates folder](https://github.com/kevinmil54/obsidian-metalogue/tree/main/Templates)**
 (open each file there and use the download button). Put both into the
 `Templates` folder you created above.
 
@@ -254,13 +254,13 @@ Your instructor may also give you a **Synthesis Note Template** and a
 "Dataview" → Install → Enable); without it, those lists show as code.
 
 ### d. Check the promote settings
-Settings → **Second Reader** → **Promote candidates** (at the top). It
+Settings → **Metalogue** → **Promote candidates** (at the top). It
 already defaults to `Templates/Permanent Note Template.md` for **Template
 path** and `Permanent notes` for **New note folder** — check both match
 where you put things, and adjust if you used different folder names.
 
 ### e. Check the import format
-Second Reader comes with this import format already set up, with the
+Metalogue comes with this import format already set up, with the
 reference in APA 7th edition. Look under **Zotero import & highlight sync**
 → **Import Formats** on the same Settings page and check it matches the
 list below. If you have no import format (for example after deleting it),
@@ -270,16 +270,16 @@ add one with these settings:
   Import.md`
 - **Output path template:** `Literature notes/{{title}}.md` — this names
   each note after the reading's title, which is how the class syllabus finds
-  your notes. (If you set this up earlier with `{{citekey}}`, Second Reader
-  offers to fix it for you — see [UPDATING.md](https://github.com/kevinmil54/second-reader-obsidian-promote/blob/main/UPDATING.md).)
+  your notes. (If you set this up earlier with `{{citekey}}`, Metalogue
+  offers to fix it for you — see [UPDATING.md](https://github.com/kevinmil54/obsidian-metalogue/blob/main/UPDATING.md).)
 - **Bibliography Style:** search **"APA"** → choose **American Psychological
   Association 7th edition**
 
 **Important:** once you save this, Obsidian gets a *new* command named after
-it — **"Second Reader: Literature Note."** That's the command you'll use to
+it — **"Metalogue: Literature Note."** That's the command you'll use to
 create every literature note. (The command always takes the format's name,
 so if you named your format something else — or upgraded from an earlier
-version with a differently named format — look for "Second Reader:" followed
+version with a differently named format — look for "Metalogue:" followed
 by that name.)
 
 ### f. (Optional, recommended) Auto-open imported notes
@@ -309,7 +309,7 @@ like:
 3. **A keyboard shortcut (optional).** Settings → **Hotkeys** → search
    **"Sync highlights"** → click `+` → press a shortcut you'll remember
    (e.g. `Cmd/Ctrl + Shift + S`). The command is also in the Command
-   Palette as **"Second Reader: Sync highlights into current note."**
+   Palette as **"Metalogue: Sync highlights into current note."**
 
 ---
 
@@ -326,7 +326,7 @@ Once setup is done, this is the whole routine per paper.
    the title or authors are blank, right-click the item → **"Retrieve
    Metadata for PDF."**
 2. **Create the literature note.** In Obsidian: Command Palette →
-   **"Second Reader: Literature Note"** (the command named after your import
+   **"Metalogue: Literature Note"** (the command named after your import
    format from step 4e). Search for the article by title or author and
    select it. Obsidian creates the note, pre-filled with title, authors,
    year, an **Open PDF** link, the Zotero link, and the full APA reference.
@@ -385,7 +385,7 @@ Once setup is done, this is the whole routine per paper.
 10. When you finish a literature note, fill in its `topics:` property. When
    three or four permanent notes share a topic, gather them into a
    **Synthesis note** (in your `Synthesis notes` folder) that says what you
-   now think about it. With Second Reader 2.11 or later the note is created
+   now think about it. With Metalogue the note is created
    for you when a topic reaches four permanent notes, with a list of the
    permanent notes you have not used yet. To make one yourself, put the topic in
    the synthesis note's `topic:` property. Use **Project notes** (in `Projects`) when you're actually
@@ -398,8 +398,8 @@ Once setup is done, this is the whole routine per paper.
 ## Writing a project
 
 When you start writing something, such as a paper for this course, run
-**Second Reader: New project** from the Command Palette. Pick a category,
-type a name, and Second Reader makes a folder in `Projects` with a project
+**Metalogue: New project** from the Command Palette. Pick a category,
+type a name, and Metalogue makes a folder in `Projects` with a project
 note and a **project letter**. The letter is where you write to your second
 reader as you work: what you plan to do as you start, what you did, and what
 comes next.
@@ -442,7 +442,7 @@ message tells you which command to run. (Zotero needs to be open.)
 ### Handing in a week's literature notes
 
 Under each week's heading in the syllabus there is a link, **Package my
-Week N literature notes for upload**. Click it and Second Reader:
+Week N literature notes for upload**. Click it and Metalogue:
 
 1. finds the literature notes you have worked on for that week's readings
    (one file per reading). Notes that are still blank, and readings you
@@ -453,8 +453,8 @@ Week N literature notes for upload**. Click it and Second Reader:
    example on Canvas).
 
 The first time, it asks for your name; you can change it later under
-Settings → Second Reader → "Your name". Clicking the link again replaces
-that week's zip with a fresh one. You can also run **"Second Reader: Package
+Settings → Metalogue → "Your name". Clicking the link again replaces
+that week's zip with a fresh one. You can also run **"Metalogue: Package
 a week's literature notes for upload"** with the syllabus open and pick the
 week.
 
@@ -468,11 +468,11 @@ turn on automatic updates there.
 
 If your literature-note template is too old to bring in highlights, Second
 Reader offers to update it for you (it asks when Obsidian starts, and again
-if you try to sync). You can also run **"Second Reader: Update
+if you try to sync). You can also run **"Metalogue: Update
 literature-note template"** from the Command Palette at any time. It only
 changes the "Quotes worth keeping" section and saves a backup of your old
 template first. For any other template change, re-download it from
-**[the class repo](https://github.com/kevinmil54/second-reader-obsidian-promote/tree/main/Templates)**
+**[the class repo](https://github.com/kevinmil54/obsidian-metalogue/tree/main/Templates)**
 and replace your copy.
 
 A newer copy of the starter vault on GitHub won't replace yours
@@ -481,11 +481,12 @@ download the new copy somewhere else and copy over only the files you need.
 Don't copy over your literature notes or permanent notes, or you'll lose
 what you wrote.
 
-### Upgrading to Second Reader 2
+### Upgrading from an older version
 
-If you set things up earlier this term (with "Second Reader: Promote
-Candidates" plus the separate "Zotero Integration" plugin), follow the
-step-by-step instructions in **[UPDATING.md](https://github.com/kevinmil54/second-reader-obsidian-promote/blob/main/UPDATING.md)**.
+If you set things up with an earlier version of the plugin (Metalogue,
+Writers Cabin, or "Metalogue: Promote Candidates" plus the separate
+"Zotero Integration" plugin), follow the step-by-step instructions in
+**[UPDATING.md](https://github.com/kevinmil54/obsidian-metalogue/blob/main/UPDATING.md)**.
 
 ---
 
@@ -493,21 +494,21 @@ step-by-step instructions in **[UPDATING.md](https://github.com/kevinmil54/secon
 
 | Symptom | Fix |
 |---|---|
-| "Second Reader: Literature Note" doesn't appear in the Command Palette | Plugin isn't enabled, the import format isn't set up yet (step 4e), or Obsidian needs a full restart (not just a reload). If you upgraded, look for "Second Reader: …" — the old "Zotero Integration: …" names are gone. |
-| An import made an empty note titled with just the citekey (e.g. `smith2023learning`) | That came from the old generic "Import notes" command, which ignores your template (Second Reader 2.0.1 and later no longer have it). Delete the empty note and use the command named after your import format ("Second Reader: Literature Note"). |
+| "Metalogue: Literature Note" doesn't appear in the Command Palette | Plugin isn't enabled, the import format isn't set up yet (step 4e), or Obsidian needs a full restart (not just a reload). If you upgraded, look for "Metalogue: …" — the old "Zotero Integration: …" names are gone. |
+| An import made an empty note titled with just the citekey (e.g. `smith2023learning`) | That came from the old generic "Import notes" command, which ignores your template (Metalogue no longer has it). Delete the empty note and use the command named after your import format ("Metalogue: Literature Note"). |
 | Every Zotero command appears twice | The old "Zotero Integration" plugin is still on — turn it off in Settings → Community plugins. |
 | Import or sync fails / "could not connect to Zotero" / "is Zotero running?" | Zotero desktop must be running. Check Zotero → Settings → Advanced → "Allow other applications to communicate with Zotero" is checked. |
 | Sync says "No new highlights" but you just highlighted | The highlights were made in another PDF app (Preview, Adobe) — make them in **Zotero's** PDF reader. Also check that the note you have open is the literature note for that paper. |
-| "open pdf" in the syllabus says you haven't made the literature note yet, but you have | The note's name doesn't match the syllabus link. If it's named by citation key (like `cai2009`), run **"Second Reader: Name literature notes by title"**; if you renamed it, rename it back to the title shown in the syllabus link. |
-| "open pdf" says it couldn't find a PDF | Make sure Zotero is open, and that the reading has its PDF attached in your Zotero library (re-import the class readings from the vault's `Second Reader Sample Readings (Zotero)` folder, or from Canvas, if it's missing). |
-| A syllabus link stays dimmed after you made the note | The note's name has to match the link exactly. If your notes are named by citation key (like `cai2009`), run **"Second Reader: Name literature notes by title"** — it renames them and fixes your import format. Otherwise rename the note to the title shown in the link. |
+| "open pdf" in the syllabus says you haven't made the literature note yet, but you have | The note's name doesn't match the syllabus link. If it's named by citation key (like `cai2009`), run **"Metalogue: Name literature notes by title"**; if you renamed it, rename it back to the title shown in the syllabus link. |
+| "open pdf" says it couldn't find a PDF | Make sure Zotero is open, and that the reading has its PDF attached in your Zotero library (re-import the class readings from the vault's `Metalogue Sample Readings (Zotero)` folder, or from Canvas, if it's missing). |
+| A syllabus link stays dimmed after you made the note | The note's name has to match the link exactly. If your notes are named by citation key (like `cai2009`), run **"Metalogue: Name literature notes by title"** — it renames them and fixes your import format. Otherwise rename the note to the title shown in the link. |
 | A syllabus link is green but you haven't written anything | Anything typed in the note body counts — check for a stray word or line. Filling in the top section (your name, course, date read) doesn't count. |
-| Readings import into Zotero without PDFs | When importing the class readings file, choose **"Copy files to the Zotero storage folder"**, and import the `.rdf` from where it sits, with its `files` folder next to it. In the starter vault that's the `Second Reader Sample Readings (Zotero)` folder. |
+| Readings import into Zotero without PDFs | When importing the class readings file, choose **"Copy files to the Zotero storage folder"**, and import the `.rdf` from where it sits, with its `files` folder next to it. In the starter vault that's the `Metalogue Sample Readings (Zotero)` folder. |
 | Sync says the note "has no citekey in its frontmatter" | Sync only works in a literature note created by the import command, which records the paper's citekey at the top of the note. Don't delete the `citekey:` line. |
 | Quotes show the PDF's sheet number instead of the printed page | The PDF's page numbering is missing or wrong. In Zotero's reader, right-click a page in the thumbnails sidebar → **Rename Page…** to set the correct number; future syncs will use it (quotes already synced keep their old number — edit them by hand). |
 | A quote I deleted from the note came back after syncing | Syncing adds any highlight that isn't in the note yet. To remove a quote for good, delete the highlight in Zotero too. |
 | A highlight you deleted in Zotero is still in the note | Syncing only *adds* quotes; it never removes them. Delete the quote in Obsidian by hand. |
 | Citation key or reference comes out blank, or shows `{{citekey}}` literally | Better BibTeX isn't installed, or Zotero wasn't restarted after installing it. |
-| Import errors on a paper with no publication year | Fixed as of the current template — if you're on an older copy, update to the latest from [the class repo](https://github.com/kevinmil54/second-reader-obsidian-promote/tree/main/Templates). |
-| Checking a candidate box just crosses out the text — no new note appears | The "Second Reader" plugin isn't enabled, the note's frontmatter is missing `tags: [literature-note]`, or the heading isn't exactly `## Permanent note candidates`. |
+| Import errors on a paper with no publication year | Fixed as of the current template — if you're on an older copy, update to the latest from [the class repo](https://github.com/kevinmil54/obsidian-metalogue/tree/main/Templates). |
+| Checking a candidate box just crosses out the text — no new note appears | The "Metalogue" plugin isn't enabled, the note's frontmatter is missing `tags: [literature-note]`, or the heading isn't exactly `## Permanent note candidates`. |
 | Reference style isn't APA | You likely set the "Citation Style" (used for inline citations) instead of the **Import Format's own "Bibliography Style"** field — these are two separate settings in the plugin. |

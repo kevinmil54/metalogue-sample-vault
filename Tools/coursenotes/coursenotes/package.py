@@ -113,12 +113,12 @@ PLUGIN_FILES = ("main.js", "manifest.json", "styles.css")
 
 def obsidian_config(cfg):
     """Files for the starter vault's .obsidian folder: settings, core plugins, and the community plugins named in
-    [package] plugins (default dataview and second-reader-promote), copied from the instructor vault with the
+    [package] plugins (default dataview and metalogue), copied from the instructor vault with the
     plugin's data.json (settings) copied only for plugins listed in [package] plugin_settings."""
     import json
     out, missing = {}, []
-    plugins = cfg.get("package", "plugins", ["dataview", "second-reader-promote"]) or []
-    with_data = cfg.get("package", "plugin_settings", ["second-reader-promote"]) or []
+    plugins = cfg.get("package", "plugins", ["dataview", "metalogue"]) or []
+    with_data = cfg.get("package", "plugin_settings", ["metalogue"]) or []
     src = os.path.join(cfg.vault_root, ".obsidian")
     out[".obsidian/app.json"] = json.dumps(OBSIDIAN_APP, indent=2)
     out[".obsidian/core-plugins.json"] = json.dumps(OBSIDIAN_CORE, indent=2)

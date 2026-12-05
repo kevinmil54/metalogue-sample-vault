@@ -19,7 +19,7 @@ Winter 2027 (last updated 2026-10-29)
 **Class:** Wednesdays, four meetings  
 **Office Hours:** *add yours*
 
-*This is a sample course that comes with the Second Reader starter vault. Every reading is openly licensed, so the PDFs come with the vault. The dates are placeholders. Replace this syllabus with your own, or use it to try the workflow.*
+*This is a sample course that comes with the Metalogue starter vault. Every reading is openly licensed, so the PDFs come with the vault. The dates are placeholders. Replace this syllabus with your own, or use it to try the workflow.*
 
 ---
 
@@ -53,7 +53,7 @@ If this course is successful you will:
 
 Each reading below has two links. **open pdf** opens your own copy of the paper in Zotero's PDF reader; it works once you've made that reading's literature note. **Literature note** is your note on the reading, and its color shows where you are: dimmed until you make it, normal once it exists, yellow once you've synced Zotero highlights into it, green once you've written in it.
 
-To make a literature note, run **Second Reader: APA Zotero import** from the command palette (hit command-P or whatever you've set the command hotkeyu to) and pick the reading. Read in Zotero with the note open beside you, click the highlighter button at the top right of the note to bring in your highlights with page numbers, and write your own notes as you go. When an idea is worth keeping, write it as a permanent note candidate and check the box to generate it as a permanent note.
+To make a literature note, run **Metalogue: APA Zotero import** from the command palette (hit command-P or whatever you've set the command hotkeyu to) and pick the reading. Read in Zotero with the note open beside you, click the highlighter button at the top right of the note to bring in your highlights with page numbers, and write your own notes as you go. When an idea is worth keeping, write it as a permanent note candidate and check the box to generate it as a permanent note.
 
 Both the literature notes and the permanent notes use templates are in the "Templates" folder. Those are text files written in markdown. You should change them to include just the features you want to use and then any future notes will use that modified template.
 

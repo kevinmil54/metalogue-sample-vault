@@ -1,6 +1,6 @@
 # Home
 
-The instructor version of the Second Reader starter vault, with one sample course.
+The instructor version of the Metalogue starter vault, with one sample course.
 
 ## Course
 

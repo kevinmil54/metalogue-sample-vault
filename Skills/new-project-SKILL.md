@@ -5,7 +5,7 @@ description: Make a new project in the user's Obsidian vault. Asks for a title, 
 
 # New project
 
-A project in your vault is a folder in `Projects/` with two notes in it: the project note (outline, notes it draws on) and the project letter (a dated log written to the second reader, whose "Permanent note candidates" the Second Reader plugin promotes into permanent notes). The plugin has the same command, "New project (folder, project note and letter)", and the two should give the same result. The Engelbart cul-de-sac project is the model for both notes.
+A project in your vault is a folder in `Projects/` with two notes in it: the project note (outline, notes it draws on) and the project letter (a dated log written to the second reader, whose "Permanent note candidates" the Metalogue plugin promotes into permanent notes). The plugin has the same command, "New project (folder, project note and letter)", and the two should give the same result. The Engelbart cul-de-sac project is the model for both notes.
 
 ## Steps
 
