@@ -1,15 +1,15 @@
-# Second Reader Sample Readings (Zotero)
+# Metalogue Sample Readings (Zotero)
 
 This folder is a Zotero collection of the SR 101 readings, exported from Zotero with **Export Collection… → Zotero RDF** and **Export Files** checked.
 
-- `Second Reader Sample Readings (Zotero).rdf` has the reference for each reading and points to its files under `files/`.
+- `Metalogue Sample Readings (Zotero).rdf` has the reference for each reading and points to its files under `files/`.
 - `files/` holds the PDFs, one folder per reading. Some readings also have a snapshot of the article's web page. Every reading was chosen because its license allows the PDF to be shared publicly (see `SOURCES.md`).
 
 ## Importing into Zotero
 
 Install Better BibTeX first (Part 3 of the setup guide).
 
-1. In Zotero, choose **File → Import…** → **A file (BibTeX, RIS, Zotero RDF, etc.)** → pick `Second Reader Sample Readings (Zotero).rdf`. Leave it in this folder, next to `files/`.
+1. In Zotero, choose **File → Import…** → **A file (BibTeX, RIS, Zotero RDF, etc.)** → pick `Metalogue Sample Readings (Zotero).rdf`. Leave it in this folder, next to `files/`.
 2. When asked about files, choose **Copy files to the Zotero storage folder**.
 3. Check that each item has a PDF under it. If one doesn't, drag that PDF from `files/` onto the item.
 

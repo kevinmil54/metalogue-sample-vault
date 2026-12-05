@@ -16,7 +16,7 @@ date-read:
 
 # Towards Understanding Sycophancy in Language Models
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=Towards%20Understanding%20Sycophancy%20in%20Language%20Models) · [Open in Zotero](zotero://select/items/@sharma2025) · **Cite:** [@sharma2025] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=Towards%20Understanding%20Sycophancy%20in%20Language%20Models) · [Open in Zotero](zotero://select/items/@sharma2025) · **Cite:** [@sharma2025] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

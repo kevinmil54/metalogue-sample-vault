@@ -7,7 +7,7 @@ status: Active
 topics: [{{topics}}]
 ---
 
-*Writing to: my second reader* · [▶️ Start](obsidian://second-reader?project-timer=start) · [🛑 Stop](obsidian://second-reader?project-timer=stop)
+*Writing to: metalogue note* · [▶️ Start](obsidian://metalogue?project-timer=start) · [🛑 Stop](obsidian://metalogue?project-timer=stop)
 
 ### {{date}}
 

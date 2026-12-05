@@ -1,8 +1,8 @@
-# Second Reader sample vault
+# Metalogue sample vault
 
-A starter Obsidian vault for the [Second Reader](https://github.com/kevinmil54/second-reader-obsidian-promote) literature-note workflow, set up the way I set up vaults for my own courses, with a four-week sample course, SR 101: Thinking With Machines, built on eight openly licensed readings about how people interact with large language models. All the PDFs are included.
+A starter Obsidian vault for the [Metalogue](https://github.com/kevinmil54/obsidian-metalogue) literature-note workflow, set up the way I set up vaults for my own courses, with a four-week sample course, SR 101: Thinking With Machines, built on eight openly licensed readings about how people interact with large language models. All the PDFs are included.
 
-Use it to try Second Reader before setting up your own course, or as a starting point for one.
+Use it to try Metalogue before setting up your own course, or as a starting point for one.
 
 This is the version to give students. Instructors who want the same vault with the master syllabus, lesson-planning templates and the Claude skills I use to plan classes should download the **instructor version** from the [`instructor` branch](https://github.com/kevinmil54/second-reader-sample-vault/tree/instructor) ([zip](https://github.com/kevinmil54/second-reader-sample-vault/archive/refs/heads/instructor.zip)).
 
@@ -31,10 +31,10 @@ second-reader-sample-vault/        open this folder in Obsidian
   Tools/make_literature_notes.py   makes the literature and author notes from a Zotero RDF export,
                                    using the author details and figure lists in Tools/
   Templates/                       literature, permanent, synthesis, project, course offering, and student and instructor class meeting templates
-  .obsidian/                       Second Reader, Dataview, Templater and Style Settings plugins,
+  .obsidian/                       Metalogue, Dataview, Templater and Style Settings plugins,
                                    AnuPpuccin theme and settings; no personal data
-  Second Reader Sample Readings (Zotero)/
-    Second Reader Sample Readings (Zotero).rdf   Zotero collection file, pointing at files/
+  Metalogue Sample Readings (Zotero)/
+    Metalogue Sample Readings (Zotero).rdf   Zotero collection file, pointing at files/
     files/                         the PDFs, all openly licensed, plus snapshots of some article pages
   SOURCES.md                       every reading with its license
 ```
@@ -42,10 +42,10 @@ second-reader-sample-vault/        open this folder in Obsidian
 ## Getting started
 
 1. Download a release (version 1.2: https://github.com/kevinmil54/second-reader-sample-vault/archive/refs/tags/v1.2.zip) or the latest version (green **Code** button → **Download ZIP**, or **Use this template** to make your own copy), and unzip it.
-2. Import the Zotero collection in `Second Reader Sample Readings (Zotero)`, following its README.
+2. Import the Zotero collection in `Metalogue Sample Readings (Zotero)`, following its README.
 3. Open the unzipped folder itself in Obsidian with **Open folder as vault**, trust the plugins, and follow `READ ME FIRST`.
 
-You need Obsidian, Zotero 7 and the Better BibTeX plugin for Zotero. Second Reader, which is in Obsidian's community plugin directory, comes installed in the vault. It runs on desktop only.
+You need Obsidian, Zotero 7 and the Better BibTeX plugin for Zotero. Metalogue, which is in Obsidian's community plugin directory, comes installed in the vault. It runs on desktop only.
 
 ## The sample course
 
@@ -70,8 +70,8 @@ Replace the syllabus, course home and meeting notes with your own. Then:
    ```
 
    Each note carries the reading's citation key from your Zotero, so after your students import the same RDF, **open pdf** and highlight sync find their own copy. Add author bios with `--authors authors.json` (format in the script's header).
-3. For the syllabus, keep a master copy with your own Zotero links and run **Second Reader: Make class copy of syllabus**. The plugin README's "For instructors" section has the details.
+3. For the syllabus, keep a master copy with your own Zotero links and run **Metalogue: Make class copy of syllabus**. The plugin README's "For instructors" section has the details.
 
 ## Licenses
 
-The notes, syllabus, templates and CSS snippet are CC BY 4.0. The readings keep their own open licenses (see SOURCES.md). The bundled plugins and theme keep their own licenses: Second Reader, Style Settings and AnuPpuccin are GPL-3.0, Templater is AGPL-3.0, and Dataview is MIT. See [LICENSE.md](LICENSE.md).
+The notes, syllabus, templates and CSS snippet are CC BY 4.0. The readings keep their own open licenses (see SOURCES.md). The bundled plugins and theme keep their own licenses: Metalogue, Style Settings and AnuPpuccin are GPL-3.0, Templater is AGPL-3.0, and Dataview is MIT. See [LICENSE.md](LICENSE.md).

@@ -4,13 +4,13 @@
 # Obsidian state that's personal to each machine
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
-.obsidian/plugins/second-reader-promote/pdfannots2json*
+.obsidian/plugins/metalogue/pdfannots2json*
 .trash/
 Uploads/*.zip
 
 # Plugin settings: only the clean ones shipped with the vault are tracked
 .obsidian/plugins/*/data.json
-!.obsidian/plugins/second-reader-promote/data.json
+!.obsidian/plugins/metalogue/data.json
 !.obsidian/plugins/obsidian-style-settings/data.json
 !.obsidian/plugins/templater-obsidian/data.json
 __pycache__/
