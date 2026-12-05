@@ -16,7 +16,7 @@ date-read:
 
 # Cognitive ease at a cost: LLMs reduce mental effort but compromise depth in student scientific inquiry
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=Cognitive%20ease%20at%20a%20cost%20-%20LLMs%20reduce%20mental%20effort%20but%20compromise%20depth%20in%20student%20scientific%20inquiry) · [Open in Zotero](zotero://select/items/@stadler2024) · **Cite:** [@stadler2024] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=Cognitive%20ease%20at%20a%20cost%20-%20LLMs%20reduce%20mental%20effort%20but%20compromise%20depth%20in%20student%20scientific%20inquiry) · [Open in Zotero](zotero://select/items/@stadler2024) · **Cite:** [@stadler2024] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

@@ -1,6 +1,6 @@
 # Home
 
-A starter vault for the Second Reader note system, with one sample course.
+A starter vault for the Metalogue note system, with one sample course.
 
 ## Course
 

@@ -16,7 +16,7 @@ date-read:
 
 # To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=To%20Trust%20or%20to%20Think%20-%20Cognitive%20Forcing%20Functions%20Can%20Reduce%20Overreliance%20on%20AI%20in%20AI-assisted%20Decision-making) · [Open in Zotero](zotero://select/items/@bucinca2021) · **Cite:** [@bucinca2021] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=To%20Trust%20or%20to%20Think%20-%20Cognitive%20Forcing%20Functions%20Can%20Reduce%20Overreliance%20on%20AI%20in%20AI-assisted%20Decision-making) · [Open in Zotero](zotero://select/items/@bucinca2021) · **Cite:** [@bucinca2021] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

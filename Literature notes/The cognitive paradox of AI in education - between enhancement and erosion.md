@@ -16,7 +16,7 @@ date-read:
 
 # The cognitive paradox of AI in education: between enhancement and erosion
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=The%20cognitive%20paradox%20of%20AI%20in%20education%20-%20between%20enhancement%20and%20erosion) · [Open in Zotero](zotero://select/items/@jose2025) · **Cite:** [@jose2025] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=The%20cognitive%20paradox%20of%20AI%20in%20education%20-%20between%20enhancement%20and%20erosion) · [Open in Zotero](zotero://select/items/@jose2025) · **Cite:** [@jose2025] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

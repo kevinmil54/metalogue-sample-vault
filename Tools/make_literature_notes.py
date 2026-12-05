@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make Second Reader literature notes and author notes from a Zotero RDF export.
+"""Make Metalogue literature notes and author notes from a Zotero RDF export.
 
 An instructor exports a course collection from Zotero (Export Collection… →
 Zotero RDF, with "Export Files"). This script reads that export and writes,
@@ -137,7 +137,7 @@ def fallback_key(it):
 
 
 def note_name(title):
-    """Second Reader's import file-name rules (replaceIllegalChars)."""
+    """Metalogue's import file-name rules (replaceIllegalChars)."""
     s = re.sub(r"\s*[*?]+\s*", " ", title).strip()
     return re.sub(r'\s*[:"<>|]+\s*', " - ", s).strip()
 
@@ -255,7 +255,7 @@ def literature_note(it, template, lead, figures):
     key = it["citekey"]
     name = note_name(it["title"])
     authors = ", ".join(full_name(p) for p in it["authors"])
-    open_pdf = f"obsidian://second-reader?open-pdf={obsidian_param(name)}"
+    open_pdf = f"obsidian://metalogue?open-pdf={obsidian_param(name)}"
     zotero = f"zotero://select/items/@{key}"
     title_yaml = it["title"].replace('"', '\\"')
 

@@ -17,7 +17,7 @@ correction: "Societies 15(9), 252 (2025): error in a table; the PDF is the corre
 
 # AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=AI%20Tools%20in%20Society%20-%20Impacts%20on%20Cognitive%20Offloading%20and%20the%20Future%20of%20Critical%20Thinking) · [Open in Zotero](zotero://select/items/@gerlich2025) · **Cite:** [@gerlich2025] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=AI%20Tools%20in%20Society%20-%20Impacts%20on%20Cognitive%20Offloading%20and%20the%20Future%20of%20Critical%20Thinking) · [Open in Zotero](zotero://select/items/@gerlich2025) · **Cite:** [@gerlich2025] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

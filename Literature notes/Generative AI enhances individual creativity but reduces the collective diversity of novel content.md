@@ -16,7 +16,7 @@ date-read:
 
 # Generative AI enhances individual creativity but reduces the collective diversity of novel content
 
-> **Zotero:** [Open PDF](obsidian://second-reader?open-pdf=Generative%20AI%20enhances%20individual%20creativity%20but%20reduces%20the%20collective%20diversity%20of%20novel%20content) · [Open in Zotero](zotero://select/items/@doshi2024) · **Cite:** [@doshi2024] · **Full text (md):** [[source-md]]
+> **Zotero:** [Open PDF](obsidian://metalogue?open-pdf=Generative%20AI%20enhances%20individual%20creativity%20but%20reduces%20the%20collective%20diversity%20of%20novel%20content) · [Open in Zotero](zotero://select/items/@doshi2024) · **Cite:** [@doshi2024] · **Full text (md):** [[source-md]]
 
 **How I read it** (check one)
 - [ ] Read in full

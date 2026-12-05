@@ -239,34 +239,34 @@ body .zt-asset-success__icon.zt-asset-success__icon svg {
   }
 }
 
-/* Second Reader: links to literature notes, colored by the student's progress.
+/* Metalogue: links to literature notes, colored by the student's progress.
    Notes not yet created keep Obsidian's own unresolved-link style.
    Override these variables in a CSS snippet to change the colors. */
 body {
-  --sr-lit-highlights-color: var(--color-yellow);
-  --sr-lit-worked-color: var(--color-green);
+  --metalogue-lit-highlights-color: var(--color-yellow);
+  --metalogue-lit-worked-color: var(--color-green);
 }
 
-.sr-lit-highlights {
-  --link-color: var(--sr-lit-highlights-color);
-  --link-color-hover: var(--sr-lit-highlights-color);
+.metalogue-lit-highlights {
+  --link-color: var(--metalogue-lit-highlights-color);
+  --link-color-hover: var(--metalogue-lit-highlights-color);
 }
 
-body a.internal-link.sr-lit-highlights.sr-lit-highlights,
-body .sr-lit-highlights.sr-lit-highlights,
-body .sr-lit-highlights.sr-lit-highlights .cm-underline,
-body .markdown-source-view .sr-lit-highlights.sr-lit-highlights .cm-hmd-internal-link {
-  color: var(--sr-lit-highlights-color);
+body a.internal-link.metalogue-lit-highlights.metalogue-lit-highlights,
+body .metalogue-lit-highlights.metalogue-lit-highlights,
+body .metalogue-lit-highlights.metalogue-lit-highlights .cm-underline,
+body .markdown-source-view .metalogue-lit-highlights.metalogue-lit-highlights .cm-hmd-internal-link {
+  color: var(--metalogue-lit-highlights-color);
 }
 
-.sr-lit-worked {
-  --link-color: var(--sr-lit-worked-color);
-  --link-color-hover: var(--sr-lit-worked-color);
+.metalogue-lit-worked {
+  --link-color: var(--metalogue-lit-worked-color);
+  --link-color-hover: var(--metalogue-lit-worked-color);
 }
 
-body a.internal-link.sr-lit-worked.sr-lit-worked,
-body .sr-lit-worked.sr-lit-worked,
-body .sr-lit-worked.sr-lit-worked .cm-underline,
-body .markdown-source-view .sr-lit-worked.sr-lit-worked .cm-hmd-internal-link {
-  color: var(--sr-lit-worked-color);
+body a.internal-link.metalogue-lit-worked.metalogue-lit-worked,
+body .metalogue-lit-worked.metalogue-lit-worked,
+body .metalogue-lit-worked.metalogue-lit-worked .cm-underline,
+body .markdown-source-view .metalogue-lit-worked.metalogue-lit-worked .cm-hmd-internal-link {
+  color: var(--metalogue-lit-worked-color);
 }

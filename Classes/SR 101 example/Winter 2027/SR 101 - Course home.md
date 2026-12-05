@@ -7,7 +7,7 @@ offering: Winter 2027
 
 # SR 101: Thinking With Machines
 
-Winter 2027 · Wednesdays · A four-week sample course for the Second Reader starter vault
+Winter 2027 · Wednesdays · A four-week sample course for the Metalogue starter vault
 
 Start here: [[Syllabus - SR 101 Thinking With Machines - student copy|Syllabus]]
 
