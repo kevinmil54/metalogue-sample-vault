@@ -27,6 +27,8 @@ metalogue-sample-vault/        open this folder in Obsidian
         ML 101 - Course home.md
         Meeting notes/             one note per class, pulling goals, questions and readings from the syllabus
         Planning/                  one folder per class with the instructor's planning note, for that day's materials
+  Examples/Samuel Hamilton/        a made-up student's permanent notes, synthesis note, and essay project
+                                   with its metalogue; delete it whenever you like
   Literature notes/                one note per reading, linked to the reader's own Zotero copy
   Authors/                         one note per lead author: short bio, links, and a photo linked from their own page
   Images/                          figures from the papers (one folder per reading), and from Zotero highlights
