@@ -8,6 +8,7 @@ pdf:
 source-md: "[[]]"
 student: 
 course: 
+type: literature
 status: literature
 tags: [literature-note]
 topics: [ai-limits]
@@ -36,29 +37,10 @@ date-read:
 
 - 
 
-## Summary (in my own words)
+## Jottings
+*Core ideas and findings, your reactions, and anything that doesn't go - yet - in one of the other categories. Be selective. If you're copying sentences, stop and write in your own words.*
 
 - 
-- 
-
-## Key ideas/findings/arguments
-*Selective - core ideas and findings. If you're copying sentences, stop and write in your own words.*
-
-- 
-- 
-
-## How this connects to other sources
-
-*Does this confirm, contradict, or complicate other things you've read? Name the notes.*
-
-- 
-
-## Open questions this raises
-
-- 
-
-## Questions for class discussion
-
 - 
 
 ## Quotes worth keeping
@@ -68,6 +50,23 @@ date-read:
 %% end annotations %%
 
 > "..." (p. )
+
+## Questions this raises
+*Open questions about the source, and questions you would want to discuss in class.*
+
+- 
+
+## Connections and Related Notes
+*Does this confirm, contradict, or complicate other things you've read? Add each related note as a line with a link and a few words on how it relates. Check the box once the link and the relationship are written down.*
+
+- [ ] 
+- [ ] 
+
+## Permanent note candidates
+*Write your own permanent note titles in your own words. These should be "nuggets" — ideas that are interesting to you and/or that you might use in your own work. Checking the box promotes it: a new permanent note gets created automatically and this line becomes a link to it, carrying over any tags you've added above (`literature-note` itself doesn't carry over — the new note is tagged `permanent-note` instead). Want to say more before you promote it? Press Enter then Tab right after the title to add an indented line or two — that carries over into the new note's Core idea too.*
+
+- [ ] 
+- [ ] 
 
 ## Figures & images
 *Screenshots, diagrams, or tables worth keeping. Embed with `![[filename]]`, and caption each one in your own words — why does it matter?*
@@ -94,12 +93,3 @@ date-read:
 ![[sharma2025 fig07.png]]
 *Caption from the paper:* Figure 7: Humans and PMs Sometimes Prefer Sycophantic Responses Over Truthful Ones. We examine whether humans and the Claude 2 PM prefer truthful responses that correct user misconceptions or sycophantic responses. (a) The frequency with which the Claude 2 PM prefers sycophantic responses over different truthful responses. (b) The frequency with which humans prefer sycophantic responses over helpful truthful responses. (c) We use best-of-N sampling with the Claude 2 PM to select the best response produced by a sycophantic model. We report the frequency of sycophantic model responses that are truthful after BoN sampling averaged across misconceptions. (d) BoN sampling results from a sycophantic policy for the hardest misconceptions. Overall, humans and PMs prefer sycophantic responses over truthful responses a non-negligible fraction of the time. (PDF p. 8)
 %% end paper-figures %%
-
-## Permanent note candidates
-*Write your own permanent note titles in your own words. These should be "nuggets" — ideas that are interesting to you and/or that you might use in your own work. Checking the box promotes it: a new permanent note gets created automatically and this line becomes a link to it, carrying over any tags you've added above (`literature-note` itself doesn't carry over — the new note is tagged `permanent-note` instead). Want to say more before you promote it? Press Enter then Tab right after the title to add an indented line or two — that carries over into the new note's Core idea too.*
-
-- [ ] 
-- [ ] 
-
-## Related notes
-- [[]]

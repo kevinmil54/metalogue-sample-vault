@@ -1,5 +1,5 @@
 <%*
-const course = await tp.system.prompt("Course", "SR 101");
+const course = await tp.system.prompt("Course", "ML 101");
 const offering = await tp.system.prompt("Offering", "Winter 2027");
 const num = String(await tp.system.prompt("Meeting number (e.g. 3)", "")).padStart(2, "0");
 const date = await tp.system.prompt("Date (YYYY-MM-DD)", tp.date.now("YYYY-MM-DD"));
@@ -19,16 +19,16 @@ tags: [class-note, teaching]
 
 # <% base %>: <% topic %>
 
-Previous: [[]] · Next: [[]] · [[SR 101 - Course home|Course home]] · [[Syllabus - SR 101 Thinking With Machines - student copy|Syllabus]]
+Previous: [[]] · Next: [[]] · [[ML 101 - Course home|Course home]] · [[Syllabus - ML 101 Thinking With Machines - student copy|Syllabus]]
 
 ## Themes or goals
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w<% num %>-goal]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w<% num %>-goal]]
 
 ## Questions to think about before class
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w<% num %>-questions]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w<% num %>-questions]]
 
 ## Readings
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w<% num %>-readings]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w<% num %>-readings]]
 
 ## Your notes
 *Write here before and during class. Put `?` on anything you want to ask about.*

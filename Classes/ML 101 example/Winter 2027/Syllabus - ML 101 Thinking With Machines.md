@@ -1,6 +1,6 @@
 ---
-tags: [teaching, sr101, syllabus]
-course: "SR 101: Thinking With Machines (sample course)"
+tags: [teaching, ml101, syllabus]
+course: "ML 101: Thinking With Machines (sample course)"
 title: "Thinking With Machines"
 term: Winter 2027
 instructor: 
@@ -11,7 +11,7 @@ last-class: 2027-02-03
 syllabus-version: 2026-10-29
 ---
 
-# SR 101: "Thinking With Machines"
+# ML 101: "Thinking With Machines"
 
 Winter 2027 (last updated 2026-10-29)
 

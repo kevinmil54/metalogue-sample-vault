@@ -1,32 +1,34 @@
 # Metalogue sample vault: instructor version
 
-A starter Obsidian vault for the [Metalogue](https://github.com/kevinmil54/obsidian-metalogue) literature-note workflow, set up the way I set up vaults for my own courses, with a four-week sample course, SR 101: Thinking With Machines, built on eight openly licensed readings about how people interact with large language models. All the PDFs are included.
+A starter Obsidian vault for the [Metalogue](https://github.com/kevinmil54/obsidian-metalogue) literature-note workflow, set up the way I set up vaults for my own courses, with a four-week sample course, ML 101: Thinking With Machines, built on eight openly licensed readings about how people interact with large language models. All the PDFs are included.
 
 Use it to try Metalogue before setting up your own course, or as a starting point for one.
 
 This is the **instructor version**. It adds the master syllabus (with Zotero links), the lesson-planning templates, the Claude skills I use to plan classes, the `coursenotes` course-setup tool, and a projects page with a project timer. Start with `INSTRUCTOR GUIDE.md` inside the vault.
 
-Give students the **student version** from the [`main` branch](https://github.com/kevinmil54/second-reader-sample-vault) instead.
+Give students the **student version** from the [`main` branch](https://github.com/kevinmil54/metalogue-sample-vault) instead.
 
 ## What's here
 
 ```
-second-reader-sample-vault/        open this folder in Obsidian
+metalogue-sample-vault/        open this folder in Obsidian
   INSTRUCTOR GUIDE.md              start here
   READ ME FIRST.md
   Home.md
-  STUDENT SETUP GUIDE - SR 101.md
+  STUDENT SETUP GUIDE - ML 101.md
   How was GenAI used in the preparation of these materials.md
   Classes/
     Lesson flow schematic.md       the five planning phases the Instructor notes follow
-    SR 101 example/
-      SR 101 changes for next time.md   changes to make the next time the course is taught
+    ML 101 example/
+      ML 101 changes for next time.md   changes to make the next time the course is taught
       Winter 2027/                 one folder per offering of the course
-        Syllabus - SR 101 Thinking With Machines.md                master syllabus, with Zotero links
-        Syllabus - SR 101 Thinking With Machines - student copy.md  made from it by Metalogue
-        SR 101 - Course home.md
+        Syllabus - ML 101 Thinking With Machines.md                master syllabus, with Zotero links
+        Syllabus - ML 101 Thinking With Machines - student copy.md  made from it by Metalogue
+        ML 101 - Course home.md
         Meeting notes/             one note per class, pulling goals, questions and readings from the syllabus
         Planning/                  one folder per class with the instructor's planning note, for that day's materials
+  Examples/Samuel Hamilton/        a made-up student's permanent notes, synthesis note, and essay project
+                                   with its metalogue; delete it whenever you like
   Literature notes/                one note per reading, linked to the reader's own Zotero copy
   Authors/                         one note per lead author: short bio, links, and a photo linked from their own page
   Images/                          figures from the papers (one folder per reading), and from Zotero highlights
@@ -47,7 +49,7 @@ second-reader-sample-vault/        open this folder in Obsidian
 
 ## Getting started
 
-1. Download the instructor version (https://github.com/kevinmil54/second-reader-sample-vault/archive/refs/heads/instructor.zip) and unzip it.
+1. Download the instructor version (https://github.com/kevinmil54/metalogue-sample-vault/archive/refs/heads/instructor.zip) and unzip it.
 2. Import the Zotero collection in `Metalogue Sample Readings (Zotero)`, following its README.
 3. Open the unzipped folder itself in Obsidian with **Open folder as vault**, trust the plugins, and follow `INSTRUCTOR GUIDE`.
 
