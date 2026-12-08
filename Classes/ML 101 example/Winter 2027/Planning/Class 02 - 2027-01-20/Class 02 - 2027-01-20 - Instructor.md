@@ -1,6 +1,6 @@
 ---
 type: class-meeting-instructor
-course: "SR 101: Thinking With Machines (sample course)"
+course: "ML 101: Thinking With Machines (sample course)"
 offering: Winter 2027
 meeting: 2
 date: 2027-01-20
@@ -13,11 +13,11 @@ tags: [teaching, class-meeting]
 
 # Class 02 - 2027-01-20: Learning when the machine has the answers (instructor)
 
-Student note: [[Class 02 - 2027-01-20 - Student]] · Syllabus: [[Syllabus - SR 101 Thinking With Machines - student copy|Syllabus]] · [[SR 101 - Course home|Course home]] · Workflow: [[Lesson flow schematic]]
+Student note: [[Class 02 - 2027-01-20 - Student]] · Syllabus: [[Syllabus - ML 101 Thinking With Machines - student copy|Syllabus]] · [[ML 101 - Course home|Course home]] · Workflow: [[Lesson flow schematic]]
 
 ## Syllabus text for this class
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w02-goal]]
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w02-questions]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w02-goal]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w02-questions]]
 
 ## Phase 1: Read and analyze
 - [ ] Readings pulled; Zotero highlights imported to literature notes

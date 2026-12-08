@@ -3,7 +3,7 @@ title: Skills
 tags: [skills]
 ---
 
-These are the Claude skills I use to plan and run classes and to work on projects in this vault. Each one is a set of instructions that tells Claude how to do one job the way I do it. They were written for my own courses and adapted here for the sample course, SR 101. Expect to edit them for yours: class length, discussion conventions, course numbers and your name in the slide header.
+These are the Claude skills I use to plan and run classes and to work on projects in this vault. Each one is a set of instructions that tells Claude how to do one job the way I do it. They were written for my own courses and adapted here for the sample course, ML 101. Expect to edit them for yours: class length, discussion conventions, course numbers and your name in the slide header.
 
 ## The skills
 

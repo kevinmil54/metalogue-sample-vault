@@ -1,16 +1,16 @@
-# SR 101 starter vault (instructor version)
+# ML 101 starter vault (instructor version)
 
 This is the instructor version. Start with `INSTRUCTOR GUIDE`. The steps below are the same ones students follow in the student version.
 
-This folder (`second-reader-sample-vault`) is a ready-made Obsidian vault for the Metalogue note system, with a four-week sample course on how people interact with large language models.
+This folder (`metalogue-sample-vault`) is a ready-made Obsidian vault for the Metalogue note system, with a four-week sample course on how people interact with large language models.
 
 1. Unzip it somewhere on your computer (not inside another vault).
-2. Open Obsidian, choose "Open folder as vault", and select the `second-reader-sample-vault` folder itself.
+2. Open Obsidian, choose "Open folder as vault", and select the `metalogue-sample-vault` folder itself.
 3. Obsidian will ask whether you trust the author of this vault. Choose "Trust author and enable plugins". If it does not ask, go to Settings > Community plugins and choose "Turn on community plugins". Metalogue, Dataview, Templater and Style Settings are already installed from Obsidian's community plugin directory, along with the AnuPpuccin theme and its settings. Obsidian keeps them up to date like any other community plugin.
 4. Open Settings > Metalogue and click the download button next to "PDF Utility".
-5. Install Zotero 7 with the Better BibTeX add-on (Part 3 of `STUDENT SETUP GUIDE - SR 101.md`).
+5. Install Zotero 7 with the Better BibTeX add-on (Part 3 of `STUDENT SETUP GUIDE - ML 101.md`).
 6. Import the course readings into Zotero (the `README.md` in the `Metalogue Sample Readings (Zotero)` folder).
-7. Start at `Classes/SR 101 example/Winter 2027`: the syllabus, the course home note, and one meeting note per class. The `Planning` folder there has an instructor's planning note for each class. Each reading's literature note is already there; open it from the syllabus.
+7. Start at `Classes/ML 101 example/Winter 2027`: the syllabus, the course home note, and one meeting note per class. The `Planning` folder there has an instructor's planning note for each class. Each reading's literature note is already there; open it from the syllabus.
 
 ## What is in the folders
 

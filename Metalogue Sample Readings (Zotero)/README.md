@@ -1,6 +1,6 @@
 # Metalogue Sample Readings (Zotero)
 
-This folder is a Zotero collection of the SR 101 readings, exported from Zotero with **Export Collection… → Zotero RDF** and **Export Files** checked.
+This folder is a Zotero collection of the ML 101 readings, exported from Zotero with **Export Collection… → Zotero RDF** and **Export Files** checked.
 
 - `Metalogue Sample Readings (Zotero).rdf` has the reference for each reading and points to its files under `files/`.
 - `files/` holds the PDFs, one folder per reading. Some readings also have a snapshot of the article's web page. Every reading was chosen because its license allows the PDF to be shared publicly (see `SOURCES.md`).

@@ -8,7 +8,7 @@ description: "Multi-phase lesson planning workflow for university courses. Use w
 
 # Multi-Phase Lesson Planning Workflow
 
-The course this planning is for, its meeting time and its length come from the syllabus, which is attached or is in the vault under `Classes/<course>/<offering>/`. The sample vault's course is SR 101: Thinking With Machines (`Classes/SR 101 example/Winter 2027/`). The skill was written for 170-minute weekly seminars; scale segment times to your own class length.
+The course this planning is for, its meeting time and its length come from the syllabus, which is attached or is in the vault under `Classes/<course>/<offering>/`. The sample vault's course is ML 101: Thinking With Machines (`Classes/ML 101 example/Winter 2027/`). The skill was written for 170-minute weekly seminars; scale segment times to your own class length.
 
 ## Overview
 
@@ -45,7 +45,7 @@ This is how the phases are run inside an Obsidian vault set up for Metalogue. Us
 
 ### Where things live
 
-Course folder: `Classes/<course>/<offering>/` (in the sample vault, `Classes/SR 101 example/Winter 2027/`)
+Course folder: `Classes/<course>/<offering>/` (in the sample vault, `Classes/ML 101 example/Winter 2027/`)
 
 - `Planning/Class NN - YYYY-MM-DD/` is one folder per class. Everything made for the class goes in it, including the slides. Do not put the .qmd or the rendered slides in Talks.
   - `Class NN - YYYY-MM-DD - Instructor.md` is the working note (made from `Templates/Class Meeting - Instructor Template.md`).
@@ -384,7 +384,7 @@ note: [One bridging sentence connecting today to next week's question.]
 
 **What not to include:** instructor notes, pacing tags (🟢🟡🔴), the hatsumon label, the research question, anticipated student responses, or any facilitation cues.
 
-Filename convention: `ed[NNN]_week[N]_agenda.md` — e.g., `sr101_week2_agenda.md`. No day in the name: the classes now meet once a week (changed Nov 4, 2026).
+Filename convention: `ed[NNN]_week[N]_agenda.md` — e.g., `ml101_week2_agenda.md`. No day in the name: the classes now meet once a week (changed Nov 4, 2026).
 
 #### Step 2: Render to PDF
 
@@ -575,7 +575,7 @@ Don't set `reference-location: document`, which moves every footnote to the end 
 
 ### Quarto YAML header
 
-Use this header for class decks. Replace the title and subtitle (for the sample course, `SR 101 · Thinking With Machines · Week N`), and put your own name, ORCID, email and affiliation in `author`. Set `date` to the class date.
+Use this header for class decks. Replace the title and subtitle (for the sample course, `ML 101 · Thinking With Machines · Week N`), and put your own name, ORCID, email and affiliation in `author`. Set `date` to the class date.
 
 ```yaml
 ---
@@ -632,7 +632,7 @@ Put custom CSS in `include-in-header` as shown, not in a `css: |` block. Quarto 
 
 ### Building and rendering the deck (lessons from Classes 06 and 07)
 
-- File location: the Class NN Planning folder, not Talks. Name it `<course>-weekNN-<topic>.qmd` (for example `sr101-week02-learning.qmd`).
+- File location: the Class NN Planning folder, not Talks. Name it `<course>-weekNN-<topic>.qmd` (for example `ml101-week02-learning.qmd`).
 - Extension: Quarto looks for `_extensions/grantmcdermott/clean` next to the .qmd and fails from a new subfolder ("Unable to read the extension 'clean'"). Copy `_extensions/` and `mathjax-config.js` from the previous class folder into the new one.
 - YAML: use the subtitle `Course number · Course title · Week N`. Keep the footnote CSS from the header above. Add `.question` (italic, margin-top 1em), `.big-num` (2.6em, weight 300), and `.zh` (2.6em, line-height 1.2) rules to `include-in-header` if the deck uses them.
 - Chinese text: put it in a `::: {.zh}` block so it renders large. A story with a Chinese term gets the characters, the pinyin, and a one-line gloss, with the source in a footnote (Class 06: the zhīyīn story of Bo Ya and Zhong Ziqi, cited to Wang, 2024).

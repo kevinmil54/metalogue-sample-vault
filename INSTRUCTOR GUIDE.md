@@ -3,7 +3,7 @@ title: Instructor guide
 tags: [teaching]
 ---
 
-This is the instructor version of the Metalogue sample vault. It has everything in the student version (the sample course SR 101, eight openly licensed readings, literature notes, author notes and templates) plus what an instructor uses to plan and run the course:
+This is the instructor version of the Metalogue sample vault. It has everything in the student version (the sample course ML 101, eight openly licensed readings, literature notes, author notes and templates) plus what an instructor uses to plan and run the course:
 
 - the master syllabus, with Zotero links, and the student copy Metalogue makes from it
 - a planning note for each class (`Planning/Class NN …/Class NN … - Instructor.md`) and the five-phase planning workflow ([[Lesson flow schematic]])
@@ -19,19 +19,19 @@ The student version is on the repository's `main` branch. Give that one to stude
 1. Unzip the vault somewhere that is not inside another vault, open Obsidian, choose **Open folder as vault**, and select the unzipped folder.
 2. Choose **Trust author and enable plugins**. Metalogue, Dataview, Templater and Style Settings are installed and update from Obsidian's community plugin directory.
 3. In Settings > Metalogue, click the download button next to **PDF utility**.
-4. Install Zotero 7 and the Better BibTeX add-on, then import `Metalogue Sample Readings (Zotero)` (its README has the steps). Part 3 of [[STUDENT SETUP GUIDE - SR 101]] covers Zotero in more detail.
+4. Install Zotero 7 and the Better BibTeX add-on, then import `Metalogue Sample Readings (Zotero)` (its README has the steps). Part 3 of [[STUDENT SETUP GUIDE - ML 101]] covers Zotero in more detail.
 
 ## 2. How the course is laid out
 
 ```
 Classes/
   Lesson flow schematic.md
-  SR 101 example/                      one folder per course
-    SR 101 changes for next time.md    notes for the next offering
+  ML 101 example/                      one folder per course
+    ML 101 changes for next time.md    notes for the next offering
     Winter 2027/                       one folder per offering
-      Syllabus - SR 101 Thinking With Machines.md               master, with your Zotero links
-      Syllabus - SR 101 Thinking With Machines - student copy.md made by Metalogue; give this to students
-      SR 101 - Course home.md
+      Syllabus - ML 101 Thinking With Machines.md               master, with your Zotero links
+      Syllabus - ML 101 Thinking With Machines - student copy.md made by Metalogue; give this to students
+      ML 101 - Course home.md
       Meeting notes/                   one student-facing note per class
       Planning/Class NN - date/        everything you make for that class
 ```
@@ -68,7 +68,7 @@ For your own course:
 
 The planning workflow has five phases: read and analyze the readings, write the lesson plan (and revise it after students' reaction papers), make the student agenda, make the slides and handouts, then fill in the student note. After class, compare what happened with what you predicted.
 
-To do this with Claude, give it the [[lesson-planning-SKILL|lesson-planning skill]] and point it at the class's instructor note, for example: "Do Phase 1 and Phase 2 for SR 101 Class 02." The skill writes into the class's Planning folder and ticks the phase checkboxes in the instructor note. [[class-agenda-SKILL]] and `Skills/agenda_md_to_pdf.py` make the one-page agenda; [[japanese-lesson-plan-SKILL]] adds anticipated student responses and a board plan.
+To do this with Claude, give it the [[lesson-planning-SKILL|lesson-planning skill]] and point it at the class's instructor note, for example: "Do Phase 1 and Phase 2 for ML 101 Class 02." The skill writes into the class's Planning folder and ticks the phase checkboxes in the instructor note. [[class-agenda-SKILL]] and `Skills/agenda_md_to_pdf.py` make the one-page agenda; [[japanese-lesson-plan-SKILL]] adds anticipated student responses and a board plan.
 
 To set up a new offering, run Templater's **Create new note from template** with `Course Offering Template`. It asks for the course, first class date, number of meetings and days between them, then makes the folders, the course home and a "changes for next time" note. Make each class's notes with the Class Meeting templates.
 
@@ -89,4 +89,4 @@ Checking a box under **Permanent note candidates** in a literature note makes a 
 ## More
 
 - Plugin documentation: https://github.com/kevinmil54/obsidian-metalogue (README and TUTORIAL)
-- What students read first: [[READ ME FIRST]] in the student version, and [[STUDENT SETUP GUIDE - SR 101]]
+- What students read first: [[READ ME FIRST]] in the student version, and [[STUDENT SETUP GUIDE - ML 101]]
