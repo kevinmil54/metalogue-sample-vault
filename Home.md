@@ -11,6 +11,7 @@ A starter vault for the Metalogue note system, with one sample course.
 - [[READ ME FIRST]]
 - Setup guide: [[STUDENT SETUP GUIDE - ML 101]]
 - [[How was GenAI used in the preparation of these materials]]
+- A worked example by a made-up student: [[About this example|Samuel Hamilton's notes]] (permanent notes, a synthesis note, and a project with its metalogue)
 
 ## Your notes
 
