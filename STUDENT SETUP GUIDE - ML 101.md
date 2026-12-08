@@ -1,4 +1,4 @@
-*This guide covers two cases. If you downloaded the SR 101 starter vault from GitHub, the vault and the course's Zotero collection come together in one download. Its folders, templates, plugins and import format are already set up, so in Part 4 you can skip "Vault folders" and steps a–e. If you are setting up your own vault from scratch, follow every step. The import command in the starter vault is "Metalogue: APA Zotero import".*
+*This guide covers two cases. If you downloaded the ML 101 starter vault from GitHub, the vault and the course's Zotero collection come together in one download. Its folders, templates, plugins and import format are already set up, so in Part 4 you can skip "Vault folders" and steps a–e. If you are setting up your own vault from scratch, follow every step. The import command in the starter vault is "Metalogue: APA Zotero import".*
 
 # Setting Up Your Metalogue Note System
 
@@ -95,11 +95,11 @@ pinch; on Mac, use TextEdit's **Format → Make Plain Text** first.
    finishes.
 3. On first launch, open or create a vault (a vault is just a folder of
    notes).
-   - **If you have the SR 101 starter vault:** download it from the link
+   - **If you have the ML 101 starter vault:** download it from the link
      you were given, or from the GitHub page with the green **Code** button →
      **Download ZIP**. Unzip it somewhere that isn't inside another vault.
      The unzipped folder is named after the version you downloaded, such as
-     `second-reader-sample-vault-1.2` or `second-reader-sample-vault-main`;
+     `metalogue-sample-vault-1.3` or `metalogue-sample-vault-main`;
      you can rename it. In Obsidian choose
      **Open folder as vault** and pick that folder itself, not the folder
      that contains it. When Obsidian asks whether you trust the author,
@@ -225,7 +225,7 @@ One plugin does everything: imports papers from Zotero, syncs your
 highlights, and promotes permanent-note candidates. You **don't** need the
 separate "Zotero Integration" community plugin; Metalogue includes it.
 
-In the SR 101 starter vault, Metalogue is already installed and
+In the ML 101 starter vault, Metalogue is already installed and
 enabled. In any other vault:
 
 1. Settings → Community plugins → **Browse** → search **"Metalogue"**
@@ -350,8 +350,8 @@ Once setup is done, this is the whole routine per paper.
 5. **Type and highlight in whatever rhythm suits you.** Highlight passages
    worth keeping in Zotero, and add a comment to a highlight when you have
    a reaction (click the highlight, then type in its comment box). At the
-   same time, type your own notes into the literature note — "Summary (in my
-   own words)," "Key ideas," questions as they occur to you.
+   same time, type your own notes into the literature note — "Jottings" for ideas and reactions,
+   "Questions this raises" as questions occur to you.
    Highlight in **Zotero's** reader, not Preview or Adobe — Zotero's reader
    is what records the real (printed) page number for each highlight.
    - **Keeping a figure or table:** use the **select-area** tool in Zotero's
@@ -415,7 +415,7 @@ spreadsheet.
 ## Using the class syllabus
 
 The syllabus is an Obsidian note. In the starter vault it's already in
-`Classes/SR 101 example/Winter 2027`, with a course home note and a meeting note
+`Classes/ML 101 example/Winter 2027`, with a course home note and a meeting note
 for each class. For another course, your instructor gives you the syllabus
 (for example on Canvas); put it in that course's folder under `Classes`. Each reading in it has two
 links:
@@ -447,7 +447,7 @@ Week N literature notes for upload**. Click it and Metalogue:
 1. finds the literature notes you have worked on for that week's readings
    (one file per reading). Notes that are still blank, and readings you
    haven't made a note for, are skipped and listed in the message;
-2. puts them in a zip named like `SR 101 Week 01 literature notes - Your Name.zip`
+2. puts them in a zip named like `ML 101 Week 01 literature notes - Your Name.zip`
    in the `Uploads` folder of your vault;
 3. shows the zip in Finder (Explorer on Windows), ready to hand in (for
    example on Canvas).

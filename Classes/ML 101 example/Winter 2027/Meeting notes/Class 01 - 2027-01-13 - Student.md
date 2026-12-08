@@ -1,25 +1,25 @@
 ---
 type: class-note
-course: "SR 101: Thinking With Machines (sample course)"
+course: "ML 101: Thinking With Machines (sample course)"
 offering: Winter 2027
-meeting: 3
-date: 2027-01-27
-topic: "Ease, depth, and sameness"
+meeting: 1
+date: 2027-01-13
+topic: "Confidence, effort, and critical thinking"
 tags: [class-note, teaching]
 ---
 
-# Class 03 - 2027-01-27: Ease, depth, and sameness
+# Class 01 - 2027-01-13: Confidence, effort, and critical thinking
 
-Previous: [[Class 02 - 2027-01-20 - Student]] · Next: [[Class 04 - 2027-02-03 - Student]] · [[SR 101 - Course home|Course home]] · [[Syllabus - SR 101 Thinking With Machines - student copy|Syllabus]]
+Previous: none · Next: [[Class 02 - 2027-01-20 - Student]] · [[ML 101 - Course home|Course home]] · [[Syllabus - ML 101 Thinking With Machines - student copy|Syllabus]]
 
 ## Themes or goals
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w03-goal]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w01-goal]]
 
 ## Questions to think about before class
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w03-questions]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w01-questions]]
 
 ## Readings
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w03-readings]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w01-readings]]
 
 ## Your notes
 *Write here before and during class. Put `?` on anything you want to ask about.*

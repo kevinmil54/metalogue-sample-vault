@@ -1,6 +1,6 @@
 ---
 type: class-note
-course: "SR 101: Thinking With Machines (sample course)"
+course: "ML 101: Thinking With Machines (sample course)"
 offering: Winter 2027
 meeting: 4
 date: 2027-02-03
@@ -10,16 +10,16 @@ tags: [class-note, teaching]
 
 # Class 04 - 2027-02-03: Who makes the judgment calls
 
-Previous: [[Class 03 - 2027-01-27 - Student]] · Next: none · [[SR 101 - Course home|Course home]] · [[Syllabus - SR 101 Thinking With Machines - student copy|Syllabus]]
+Previous: [[Class 03 - 2027-01-27 - Student]] · Next: none · [[ML 101 - Course home|Course home]] · [[Syllabus - ML 101 Thinking With Machines - student copy|Syllabus]]
 
 ## Themes or goals
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w04-goal]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w04-goal]]
 
 ## Questions to think about before class
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w04-questions]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w04-questions]]
 
 ## Readings
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w04-readings]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w04-readings]]
 
 ## Your notes
 *Write here before and during class. Put `?` on anything you want to ask about.*

@@ -2,14 +2,14 @@
 type: note
 created: 2026-11-03
 topics: [teaching-practice]
-course: "SR 101: Thinking With Machines (sample course)"
+course: "ML 101: Thinking With Machines (sample course)"
 ---
 
-# SR 101 changes for next time
+# ML 101 changes for next time
 
 Changes to make the next time I teach this course. Add items as they come up; check them off when they're in the new syllabus or planning notes.
 
-This offering: [[SR 101 - Course home]]
+This offering: [[ML 101 - Course home]]
 
 ## Whole course
 - [ ] 

@@ -1,33 +1,36 @@
 # Metalogue sample vault
 
-A starter Obsidian vault for the [Metalogue](https://github.com/kevinmil54/obsidian-metalogue) literature-note workflow, set up the way I set up vaults for my own courses, with a four-week sample course, SR 101: Thinking With Machines, built on eight openly licensed readings about how people interact with large language models. All the PDFs are included.
+A starter Obsidian vault for the [Metalogue](https://github.com/kevinmil54/obsidian-metalogue) literature-note workflow, set up the way I set up vaults for my own courses, with a four-week sample course, ML 101: Thinking With Machines, built on eight openly licensed readings about how people interact with large language models. All the PDFs are included.
 
 Use it to try Metalogue before setting up your own course, or as a starting point for one.
 
-This is the version to give students. Instructors who want the same vault with the master syllabus, lesson-planning templates and the Claude skills I use to plan classes should download the **instructor version** from the [`instructor` branch](https://github.com/kevinmil54/second-reader-sample-vault/tree/instructor) ([zip](https://github.com/kevinmil54/second-reader-sample-vault/archive/refs/heads/instructor.zip)).
+This is the version to give students. Instructors who want the same vault with the master syllabus, lesson-planning templates and the Claude skills I use to plan classes should download the **instructor version** from the [`instructor` branch](https://github.com/kevinmil54/metalogue-sample-vault/tree/instructor) ([zip](https://github.com/kevinmil54/metalogue-sample-vault/archive/refs/heads/instructor.zip)).
 
 ## What's here
 
 ```
-second-reader-sample-vault/        open this folder in Obsidian
+metalogue-sample-vault/        open this folder in Obsidian
   READ ME FIRST.md
   Home.md
-  STUDENT SETUP GUIDE - SR 101.md
+  STUDENT SETUP GUIDE - ML 101.md
   How was GenAI used in the preparation of these materials.md
   Classes/
     Lesson flow schematic.md       the five planning phases the Instructor notes follow
-    SR 101 example/
-      SR 101 changes for next time.md   changes to make the next time the course is taught
+    ML 101 example/
+      ML 101 changes for next time.md   changes to make the next time the course is taught
       Winter 2027/                 one folder per offering of the course
-        Syllabus - SR 101 Thinking With Machines - student copy.md
-        SR 101 - Course home.md
+        Syllabus - ML 101 Thinking With Machines - student copy.md
+        ML 101 - Course home.md
         Meeting notes/             one note per class, pulling goals, questions and readings from the syllabus
         Planning/                  one folder per class with the instructor's planning note, for that day's materials
+  Examples/Samuel Hamilton/        a made-up student's permanent notes, synthesis note, and essay project
+                                   with its metalogue; delete it whenever you like
   Literature notes/                one note per reading, linked to the reader's own Zotero copy
   Authors/                         one note per lead author: short bio, links, and a photo linked from their own page
   Images/                          figures from the papers (one folder per reading), and from Zotero highlights
   Permanent notes/  Synthesis notes/  Inbox/  Uploads/
-  Projects/                        project notes and letters; "New project" makes them, Start/Stop time each session
+  Projects/                        Projects home, plus one folder per project with its project note and metalogue;
+                                   "New project" makes them, Start/Stop in the metalogue time each session
   Tools/make_literature_notes.py   makes the literature and author notes from a Zotero RDF export,
                                    using the author details and figure lists in Tools/
   Templates/                       literature, permanent, synthesis, project, course offering, and student and instructor class meeting templates
@@ -41,7 +44,7 @@ second-reader-sample-vault/        open this folder in Obsidian
 
 ## Getting started
 
-1. Download a release (version 1.2: https://github.com/kevinmil54/second-reader-sample-vault/archive/refs/tags/v1.2.zip) or the latest version (green **Code** button → **Download ZIP**, or **Use this template** to make your own copy), and unzip it.
+1. Download a release (version 1.3: https://github.com/kevinmil54/metalogue-sample-vault/archive/refs/tags/v1.3.zip) or the latest version (green **Code** button → **Download ZIP**, or **Use this template** to make your own copy), and unzip it.
 2. Import the Zotero collection in `Metalogue Sample Readings (Zotero)`, following its README.
 3. Open the unzipped folder itself in Obsidian with **Open folder as vault**, trust the plugins, and follow `READ ME FIRST`.
 

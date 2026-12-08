@@ -1,5 +1,5 @@
 <%*
-const course = await tp.system.prompt("Course", "SR 101: Thinking With Machines (sample course)");
+const course = await tp.system.prompt("Course", "ML 101: Thinking With Machines (sample course)");
 const offering = await tp.system.prompt("Offering", "Winter 2027");
 const num = String(await tp.system.prompt("Meeting number (e.g. 3)", "")).padStart(2, "0");
 const date = await tp.system.prompt("Date (YYYY-MM-DD)", tp.date.now("YYYY-MM-DD"));
@@ -32,11 +32,11 @@ tags: [teaching, class-meeting]
 
 # <% base %>: <% topic %> (instructor)
 
-Student note: [[<% base %> - Student]] · Syllabus: [[Syllabus - SR 101 Thinking With Machines - student copy|Syllabus]] · Workflow: [[Lesson flow schematic]]
+Student note: [[<% base %> - Student]] · Syllabus: [[Syllabus - ML 101 Thinking With Machines - student copy|Syllabus]] · Workflow: [[Lesson flow schematic]]
 
 ## Syllabus text for this class
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w<% num %>-goal]]
-![[Syllabus - SR 101 Thinking With Machines - student copy#^w<% num %>-questions]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w<% num %>-goal]]
+![[Syllabus - ML 101 Thinking With Machines - student copy#^w<% num %>-questions]]
 
 ## Phase 1: Read and analyze
 - [ ] Readings pulled; Zotero highlights imported to literature notes
