@@ -1,4 +1,5 @@
 ---
+type: permanent
 title: "{{title}}"
 status: permanent
 tags: [{{tags}}]
