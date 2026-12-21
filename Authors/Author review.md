@@ -27,3 +27,14 @@ FROM #author
 WHERE verified
 SORT file.name ASC
 ```
+
+## Literature notes with author info to check
+
+When you import a paper, Metalogue looks up its lead author in free scholarly databases and rates how sure it is. These notes still have the "I've checked the author information" box unticked. Low ratings first.
+
+```dataview
+TABLE author-confidence AS "Confidence", author AS "Authors"
+FROM #literature-note
+WHERE author-confidence AND !author-checked
+SORT choice(author-confidence = "low", 0, choice(author-confidence = "medium", 1, 2)) ASC, file.name ASC
+```
