@@ -44,7 +44,7 @@ metalogue-sample-vault/        open this folder in Obsidian
 
 ## Getting started
 
-1. Download the [latest release](https://github.com/kevinmil54/metalogue-sample-vault/releases/latest) (its **Source code (zip)**) or the newest unreleased version (green **Code** button → **Download ZIP**, or **Use this template** to make your own copy), and unzip it.
+1. Download the newest tagged version (on the [Tags page](https://github.com/kevinmil54/metalogue-sample-vault/tags), click **zip** under the top tag) or the newest untagged version (green **Code** button → **Download ZIP**, or **Use this template** to make your own copy), and unzip it.
 2. Import the Zotero collection in `Metalogue Sample Readings (Zotero)`, following its README.
 3. Open the unzipped folder itself in Obsidian with **Open folder as vault**, trust the plugins, and follow `READ ME FIRST`.
 
