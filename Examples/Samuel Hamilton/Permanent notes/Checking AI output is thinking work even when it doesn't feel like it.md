@@ -5,7 +5,7 @@ status: permanent
 tags: [permanent-note]
 topics: [thinking-with-ai]
 created: 2027-02-08
-source: "[[Who does the thinking - letter]]"
+source: "[[Who does the thinking - metalogue]]"
 example: true
 ---
 
@@ -37,4 +37,4 @@ If checking doesn't feel like work, people will skip it when they're tired or ru
 As the opening story of the essay.
 
 ## Source
-- [[Who does the thinking - letter]] — promoted from my metalogue
+- [[Who does the thinking - metalogue]] — promoted from my metalogue
