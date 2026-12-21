@@ -78,7 +78,7 @@ Students hand in a week's literature notes with the **Package my Week N** link i
 
 ## 7. Projects
 
-[[Projects home]] lists your projects and the time you've spent on each. Its **➕ New project** link (or the command **Metalogue: New project**) asks for a category and a name and makes a folder with a project note and a project letter. The letter is a dated log written to your second reader. Click **▶️ Start** when you sit down to write and **🛑 Stop** when you finish; Stop shows the session's length and the project's total. Every session is saved in `Projects/project-time-log.csv`.
+[[Projects home]] lists your projects and the time you've spent on each. Its **➕ New project** link (or the command **Metalogue: New project**) asks for a category and a name and makes a folder with a project note and a metalogue. The metalogue is a dated log of the writing, addressed to the instructor or an imagined reader. Click **▶️ Start** when you sit down to write and **🛑 Stop** when you finish; Stop shows the session's length and the project's total. Every session is saved in `Projects/project-time-log.csv`.
 
 The categories are set in Settings > Metalogue > Projects, one per line. Add `| folder | template` to a line to give a category its own folder or template.
 

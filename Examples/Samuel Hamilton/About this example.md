@@ -11,7 +11,7 @@ example: true
 - `Permanent notes/`: nine permanent notes. Eight were promoted from the course's literature notes and one from Samuel's metalogue. Each has the topic `thinking-with-ai`.
 - [[Synthesis - thinking with ai]]: his synthesis note for the week 4 assignment, built from those permanent notes.
 - [[Who does the thinking]]: a project (an essay for the course blog), with its outline built from the synthesis note.
-- [[Who does the thinking - letter]]: the project's metalogue, a dated log of each writing session. Its ▶️ Start and 🛑 Stop links time each session; three of Samuel's sessions are in `Projects/project-time-log.csv`, so they show up on [[Projects home]].
+- [[Who does the thinking - metalogue]]: the project's metalogue, a dated log of each writing session. Its ▶️ Start and 🛑 Stop links time each session; three of Samuel's sessions are in `Projects/project-time-log.csv`, so they show up on [[Projects home]].
 
 ## How to read it
 

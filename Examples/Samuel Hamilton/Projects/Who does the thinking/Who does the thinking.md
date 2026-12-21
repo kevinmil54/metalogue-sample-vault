@@ -14,7 +14,7 @@ example: true
 > [!example] Example notes
 > Samuel Hamilton is a made-up ML 101 student (the name comes from the farmer and inventor in Steinbeck's *East of Eden*). His notes show what the system looks like a few weeks into the course. Delete the `Examples` folder whenever you like.
 
-Metalogue: [[Who does the thinking - letter]]
+Metalogue: [[Who does the thinking - metalogue]]
 
 %% project: a short word, the same on every note you want collected here, for example final-project. synthesis: links to your synthesis notes. draft: a link to your draft note. Links in properties need quotes, like "[[Note title]]". %%
 

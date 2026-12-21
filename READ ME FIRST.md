@@ -24,7 +24,7 @@ This folder (`metalogue-sample-vault`) is a ready-made Obsidian vault for the Me
 | Projects | Projects home, and your projects: run "Metalogue: New project" to start one |
 | Inbox | New notes land here until you file them |
 | Images | Figures from the papers, images from your Zotero highlights, and screenshots |
-| Templates | Literature note, permanent note, synthesis note, project, project letter, course offering and class meeting templates |
+| Templates | Literature note, permanent note, synthesis note, project, metalogue (project letter), course offering and class meeting templates |
 | Skills | The Claude skills for lesson planning, agendas, board plans, term reports and course setup |
 | Uploads | Zips made by the syllabus's "Package my Week N" links |
 | Metalogue Sample Readings (Zotero) | The readings, ready to import into Zotero |
