@@ -1,9 +1,9 @@
 ---
 type: project
-project: <% window.srNewProject ? window.srNewProject.name : await tp.system.prompt("Project slug (must match the folder name and the project: property of every note in it)") %>
-output-type: <% window.srNewProject ? window.srNewProject.outputType : await tp.system.suggester(["talk","article","book-chapter","grant","course","personal","other"],["talk","article","book-chapter","grant","course","personal","other"]) %>
-category: [<% window.srNewProject ? window.srNewProject.category : "" %>]
-status: <% window.srNewProject ? "Active" : await tp.system.suggester(["Active","Stalled","Completed"],["Active","Stalled","Completed"]) %>
+project: <% window.metalogueNewProject ? window.metalogueNewProject.name : await tp.system.prompt("Project slug (must match the folder name and the project: property of every note in it)") %>
+output-type: <% window.metalogueNewProject ? window.metalogueNewProject.outputType : await tp.system.suggester(["talk","article","book-chapter","grant","course","personal","other"],["talk","article","book-chapter","grant","course","personal","other"]) %>
+category: [<% window.metalogueNewProject ? window.metalogueNewProject.category : "" %>]
+status: <% window.metalogueNewProject ? "Active" : await tp.system.suggester(["Active","Stalled","Completed"],["Active","Stalled","Completed"]) %>
 synthesis: []
 draft: ""
 created: <% tp.date.now("YYYY-MM-DD") %>

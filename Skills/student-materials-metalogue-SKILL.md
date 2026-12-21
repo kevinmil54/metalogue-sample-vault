@@ -74,10 +74,9 @@ The import replaces `:` `"` `<` `>` `|` with " - " and `*` `?` with a space; the
 ## Starter vault and update package
 
 **Starter vault** (new students): the five folders above (empty except `Templates`, which has the four templates), `Classes/<Course> <Term>/` with the student copy of the syllabus, the course home and the student meeting notes, and a `READ ME FIRST.md`. **Never include instructor literature notes**: they have the same names as the notes students will make, so the syllabus links would find the instructor's notes instead of theirs (wrong progress colors, "open pdf" failing). Include a preconfigured `.obsidian` folder so students skip section 4 of the guide (except 4h). When they open the folder as a vault and click "Trust author and enable plugins", everything is set up:
-- `community-plugins.json`: `obsidian42-brat`, `metalogue`, `dataview`, `obsidian-style-settings` (nothing else; the instructor's personal and AI plugins stay out)
+- `community-plugins.json`: `metalogue`, `dataview`, `obsidian-style-settings` (nothing else; Metalogue is in Obsidian's community plugin directory, so BRAT is no longer needed; the instructor's personal and AI plugins stay out)
 - `plugins/<id>/`: `main.js`, `manifest.json` and `styles.css` copied from the instructor's vault (Metalogue from the repo build)
 - Metalogue `data.json`: import format named "Literature Note", output `Literature notes/{{title}}.md`, template `Templates/Literature Note Template - Zotero Import.md`, APA, open notes after import; promote to `Permanent notes` with `Templates/Permanent Note Template.md`
-- BRAT `data.json`: only `kevinmil54/obsidian-metalogue`, unfrozen, so it updates at startup; no token
 - Style Settings `data.json`: only the `anuppuccin-theme-settings@@` keys from the instructor's
 - `themes/AnuPpuccin/`, `appearance.json` (AnuPpuccin, light, accent `#8b6df0`, snippet `sr-candidate-tag-color`), `snippets/sr-candidate-tag-color.css`, `templates.json` (folder `Templates`)
 - No `workspace.json` and no paid or personal-use-only snippets (Nick Milo's Pro callouts, TfTHacker's Cornell CSS)
@@ -112,4 +111,4 @@ When editing course notes in bulk, back them up to the scratchpad first and conf
 
 - **Syllabus edited:** run the class-copy command again, rename, replace the Canvas file, short announcement.
 - **New readings:** export only the new items into a new readings file; students import it the same way. Re-importing the whole collection creates duplicates in students' Zotero.
-- **Plugin updated:** students update through BRAT (see UPDATING.md); the plugin offers template and note-name fixes on startup.
+- **Plugin updated:** students update through Settings → Community plugins → Check for updates; the plugin offers template and note-name fixes on startup.
