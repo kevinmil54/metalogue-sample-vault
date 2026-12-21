@@ -19,7 +19,7 @@ Projects are sorted by the `category:` property of each project note. Change a p
 ## Time on projects
 
 ```dataviewjs
-// Totals from Projects/project-time-log.csv, written by ▶️ Start and 🛑 Stop in each project letter.
+// Totals from Projects/project-time-log.csv, written by ▶️ Start and 🛑 Stop in each project metalogue.
 const path = "Projects/project-time-log.csv";
 if (!(await app.vault.adapter.exists(path))) {
   dv.paragraph("*No timed sessions yet.*");
@@ -57,4 +57,4 @@ if (!(await app.vault.adapter.exists(path))) {
 ```
 
 
-*Each ▶️ Start and 🛑 Stop in a project letter adds a row to `Projects/project-time-log.csv`, which opens in a spreadsheet or R.*
+*Each ▶️ Start and 🛑 Stop in a project metalogue adds a row to `Projects/project-time-log.csv`, which opens in a spreadsheet or R.*

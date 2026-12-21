@@ -4,7 +4,7 @@ A starter Obsidian vault for the [Metalogue](https://github.com/kevinmil54/obsid
 
 Use it to try Metalogue before setting up your own course, or as a starting point for one.
 
-This is the version to give students. Instructors who want the same vault with the master syllabus, lesson-planning templates and the Claude skills I use to plan classes should download the **instructor version** from the [`instructor` branch](https://github.com/kevinmil54/metalogue-sample-vault/tree/instructor) ([zip](https://github.com/kevinmil54/metalogue-sample-vault/archive/refs/heads/instructor.zip)).
+This is the version to give students. It includes an instructor's planning note for each class (in `Planning/`) and the instructor class-meeting template, so students can see how each class was planned; delete them if you'd rather students didn't. Instructors who want the same vault with the master syllabus, lesson-planning templates and the Claude skills I use to plan classes should download the **instructor version** from the [`instructor` branch](https://github.com/kevinmil54/metalogue-sample-vault/tree/instructor) ([zip](https://github.com/kevinmil54/metalogue-sample-vault/archive/refs/heads/instructor.zip)).
 
 ## What's here
 
@@ -44,7 +44,7 @@ metalogue-sample-vault/        open this folder in Obsidian
 
 ## Getting started
 
-1. Download a release (version 1.3: https://github.com/kevinmil54/metalogue-sample-vault/archive/refs/tags/v1.3.zip) or the latest version (green **Code** button → **Download ZIP**, or **Use this template** to make your own copy), and unzip it.
+1. Download the [latest release](https://github.com/kevinmil54/metalogue-sample-vault/releases/latest) (its **Source code (zip)**) or the newest unreleased version (green **Code** button → **Download ZIP**, or **Use this template** to make your own copy), and unzip it.
 2. Import the Zotero collection in `Metalogue Sample Readings (Zotero)`, following its README.
 3. Open the unzipped folder itself in Obsidian with **Open folder as vault**, trust the plugins, and follow `READ ME FIRST`.
 

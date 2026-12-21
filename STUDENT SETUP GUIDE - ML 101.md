@@ -400,11 +400,11 @@ Once setup is done, this is the whole routine per paper.
 When you start writing something, such as a paper for this course, run
 **Metalogue: New project** from the Command Palette. Pick a category,
 type a name, and Metalogue makes a folder in `Projects` with a project
-note and a **project letter**. The letter is where you write to your second
-reader as you work: what you plan to do as you start, what you did, and what
-comes next.
+note and a **metalogue** (`<name> - metalogue.md`). The metalogue is a
+running letter to your instructor or an imagined reader, written as you work:
+what you plan to do as you start, what you did, and what comes next.
 
-Click **▶️ Start** at the top of the letter when you sit down to write. It
+Click **▶️ Start** at the top of the metalogue when you sit down to write. It
 adds today's entry with the time. Click **🛑 Stop** when you finish; a
 message shows how long you worked and your total for the project. Each
 session is saved in `Projects/project-time-log.csv`, which opens in any
@@ -483,9 +483,9 @@ what you wrote.
 
 ### Upgrading from an older version
 
-If you set things up with an earlier version of the plugin (Metalogue,
-Writers Cabin, or "Metalogue: Promote Candidates" plus the separate
-"Zotero Integration" plugin), follow the step-by-step instructions in
+If you set things up with an earlier version of the plugin (Writers
+Cabin, Second Reader, or "Second Reader: Promote Candidates" plus the
+separate "Zotero Integration" plugin), follow the step-by-step instructions in
 **[UPDATING.md](https://github.com/kevinmil54/obsidian-metalogue/blob/main/UPDATING.md)**.
 
 ---
